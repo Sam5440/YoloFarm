@@ -1,0 +1,9 @@
+yolov8n.pt
+yolo11n.pt
+yolov8s.pt
+/.idea/*
+1.jpg
+2.jpg
+/.trae/
+/datasets/
+/runs/
